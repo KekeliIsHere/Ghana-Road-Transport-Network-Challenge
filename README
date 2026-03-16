@@ -1,0 +1,8 @@
+The program implements the Ghana road transport network using a directed graph structure with an adjacency list. It includes functionality for loading the dataset, computing shortest-distance and fastest-time routes using Dijkstra’s algorithm, generating the top three shortest-distance paths, calculating fuel and travel costs, and providing route recommendations through an interactive terminal interface.
+
+Interactive Features
+-Users can query multiple routes without restarting
+-Users can update road conditions
+-Users can add new roads
+-Users can remove roads
+-The graph updates dynamically and Dijkstra recomputes routes
